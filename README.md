@@ -58,7 +58,7 @@
 ### 🚢 Ferry Ticket Booking Platform
 A web-based platform that allows users to search routes, book ferry tickets, and make payments online.
 
-### 🧩 Sudoku Game
+### 🧩 GoVibe
 A Java-based Sudoku application developed as an academic project.
 
 ### ❤️ Kind Heart
@@ -66,18 +66,13 @@ A community project that raises funds to support people in difficult circumstanc
 
 ---
 
-## 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
 
 ---
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: YOUR_LINKEDIN
+- GitHub: https://github.com/tabzz-source
 
 ---
 
